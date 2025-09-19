@@ -1,0 +1,84 @@
+body {
+  background: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.dog-img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px #ccc;
+}
+
+
+.chat-container {
+  background: #fff;
+  max-width: 320px;
+  margin: 40px auto;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.chat-header {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.chat-messages {
+  margin-bottom: 12px;
+}
+
+.message {
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 16px;
+  max-width: 70%;
+}
+
+.message.left {
+  background: #7c2ad9;
+  color: #fff;
+  text-align: left;
+}
+
+.message.right {
+  background: #e5e5e5;
+  color: #333;
+  text-align: right;
+  margin-left: auto;
+}
+
+.chat-options {
+  margin-bottom: 12px;
+}
+
+.chat-options div {
+  background: #eee;
+  margin: 4px 0;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+
+.chat-input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-top: 8px;
+}
+.chat-header-bar {
+  background: #8555e5; 
+  padding: 14px 0;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 16px;
+}
